@@ -1,0 +1,11 @@
+Backup your files to Google Drive using Grive2 client in a docker container - 
+- Before you Start this Container: 
+1. Go to [https://github.com/sabeechen/hassio-google-drive-backup/blob/master/LOCAL_AUTH.md](https://github.com/sabeechen/hassio-google-drive-backup/blob/master/LOCAL_AUTH.md) and follow the steps 
+2. Go to this URL and append your **CLIENT_ID** _https://accounts.google.com/o/oauth2/authscope=https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fdrive&redirect_uri=urn:ietf:wg:oauth:2.0:oob&response_type=code&client_id=**FILL_HERE_YOUR_CLIENT_ID**_
+3. Give permission to the app and copy the CODE provided 
+4. Fill in this template with **CLIENT_ID**, **SECRET**, and **CODE** 
+5. Run it the first time and let it start Sync 
+6. Once it starts you can now remove the CODE variable from this template to be safe 
+7. Enjoy Grive2 on Unraid!! 
+8. Set GRIVE_PARAMS to for example -s my_drive_folder to sync that specific folder on Google Drive 
+9. Leaving this field blank will sync your whole Google Drive.
