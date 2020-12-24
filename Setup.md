@@ -1,5 +1,5 @@
-Backup your files to Google Drive using Grive2 client in a docker container - 
-- Before you Start this Container: 
+Backup your files to Google Drive using Grive2 client in a docker container:
+
 1. Go to [https://github.com/sabeechen/hassio-google-drive-backup/blob/master/LOCAL_AUTH.md](https://github.com/sabeechen/hassio-google-drive-backup/blob/master/LOCAL_AUTH.md) and follow the steps 
 2. Append your **CLIENT_ID** and then go to this URL _https://accounts.google.com/o/oauth2/authscope=https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fdrive&redirect_uri=urn:ietf:wg:oauth:2.0:oob&response_type=code&client_id= **FILL_HERE_YOUR_CLIENT_ID**_
 3. Give permission to the app and copy the **CODE** provided 
