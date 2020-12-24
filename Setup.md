@@ -6,6 +6,6 @@ Please follow these steps before starting:
 4. Fill in the Parameters with **CLIENT_ID**, **SECRET**, and **CODE** 
 5. Run it the first time and let it start Sync 
 6. Once it starts you can now remove the CODE variable from this template to be safe 
-7. Enjoy Grive2 on Unraid!! 
+7. Enjoy Grive2!! 
 8. Set GRIVE_PARAMS to for example -s my_drive_folder to sync that specific folder on Google Drive 
 9. Leaving this field blank will sync your whole Google Drive.
