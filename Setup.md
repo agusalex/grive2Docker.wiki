@@ -9,3 +9,4 @@ Please follow these steps before starting:
 7. Enjoy Grive2!! 
 8. Set GRIVE_PARAMS to for example -s my_drive_folder to sync that specific folder on Google Drive 
 9. Leaving this field blank will sync your whole Google Drive.
+10. Set up a crontab on **CRON** https://crontab.guru/
